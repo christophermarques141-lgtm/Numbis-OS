@@ -1,1 +1,1 @@
-# Numbis-OS
+Credits to cherri for the apps
